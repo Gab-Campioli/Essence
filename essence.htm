@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .informações {
+            font-size: small;
+            color: grey;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid text-start">
+        <div class="row mt-3">
+            <div class="col">
+                <img src="imgessence/logo.png" alt="logo" width="120px">
+            </div>
+        </div>
+
+        <!-- menu -->
+
+            <div class="row">
+                <div class="col">
+                    <nav class="navbar navbar-expand-lg">
+                        <div class="container">
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false"
+                                aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                                <ul class="navbar-nav">
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Perfumes
+                                        </a>
+                                        <ul class="dropdown-menu">
+
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Corpo e banho
+                                        </a>
+                                        <ul class="dropdown-menu">
+
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Linha Ambiente
+                                        </a>
+                                        <ul class="dropdown-menu">
+
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Promoções
+                                        </a>
+                                        <ul class="dropdown-menu">
+
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- carousel -->
+            <div class="row">
+                <div class="col p-0">
+                    <div id="botoesCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#botoesCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#botoesCarousel" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#botoesCarousel" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#botoesCarousel" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="imgessence/carrousel essence.png" class="d-block w-100" alt="imagem1">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#botoesCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#botoesCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- informações -->
+            <div class="row bg-body-secondary">
+                <div class="col">
+                    <div class="container">
+                        <div class="row p-4">
+                            <div class="col">
+                                <div class="row">
+                                    <div class="border border-black rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width:60px; height:60px;">
+                                        <i class="bi bi-percent fs-3"></i>
+                                    </div>
+                                    <div class="col-9">
+                                        <h6 class="bold"> Frete Grátis </h6>
+                                        <span class="informações">Nas compras acima de R$400,00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="row">
+                                    <div class="border border-black rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width:60px; height:60px;">
+                                        <i class="bi bi-credit-card-2-front fs-3"></i>
+                                    </div>
+                                    <div class="col-9">
+                                        <h6 class="bold"> Pague no Cartão </h6>
+                                        <span class="informações">Parcelado em até 12x sem juros</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="row">
+                                    <div class="border border-black rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width:60px; height:60px;">
+                                        <i class="bi bi bi-shield-check fs-3"></i>
+                                    </div>
+                                    <div class="col-9">
+                                        <h6 class="bold"> Site Seguro </h6>
+                                        <span class="informações">Blindado com certificado SSL</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="row">
+                                    <div class="border border-black rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width:60px; height:60px;">
+                                        <i class="bi bi-box-seam-fill fs-3"></i>
+                                    </div>
+                                    <div class="col-9">
+                                        <h6 class="bold"> Prazo de Entrega </h6>
+                                        <span class="informações">Envio em até 5 dias úteis + prazo do entregador</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- perfumes -->
+            <div class="row">
+                <div class="col mb-5">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col">
+                                <h3 class="fw-bold m-4 text-center"> Últimos Lançamentos</h3>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-3">
+                                <div class="card border-0 border-bottom pb-3 rounded-0 p-4">
+                                    <img src="imgessence/sauvagedior.jpg" alt="Perfume Ipsum Selvagem">
+                                    <p class="text-center mt-3">Perfume Ipsum Selvagem</p>
+                                    <strong class="text-center fs-4">R$32,90</strong>
+                                    <span class="text-center"><b>6</b>x de <b>R$5,48</b> sem juros</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="card border-0 border-bottom pb-3 rounded-0 p-4">
+                                    <img src="imgessence/sauvagedior.jpg" alt="Perfume Lorem Selvagem">
+                                    <p class="text-center mt-3">Perfume Lorem Selvagem</p>
+                                    <strong class="text-center fs-4">R$32,90</strong>
+                                    <span class="text-center"><b>6</b>x de <b>R$5,48</b> sem juros</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="card border-0 border-bottom pb-3 rounded-0 p-4">
+                                    <img src="imgessence/sauvagedior.jpg" alt="Perfume Dolor Selvagem">
+                                    <p class="text-center mt-3">Perfume Dolor Selvagem</p>
+                                    <strong class="text-center fs-4">R$32,90</strong>
+                                    <span class="text-center"><b>6</b>x de <b>R$5,48</b> sem juros</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="card border-0 border-bottom pb-3 rounded-0 p-4">
+                                    <img src="imgessence/sauvagedior.jpg" alt="Perfume Siamet Selvagem">
+                                    <p class="text-center mt-3">Perfume Siamet Selvagem</p>
+                                    <strong class="text-center fs-4">R$32,90</strong>
+                                    <span class="text-center"><b>6</b>x de <b>R$5,48</b> sem juros</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- rodapé -->
+            <div class="row mt-5">
+                <div class="col p-0">
+                    <div class="container-fluid mt-5">
+                        <div class="row bg-body-secondary p-4">
+                            <div class="col-12 col-md-4">
+                                <h4 class="mb-3">Quem somos</h4>
+                                <p class="lh-lg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae
+                                    deserunt eaque
+                                    eligendi atque
+                                    alias
+                                    hic, autem reiciendis, quasi officia suscipit magnam provident excepturi porro
+                                    consequuntur.
+                                    Earum
+                                    asperiores dolores aliquam accusantium.</p>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <h4 class="mb-3">Categorias</h4>
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Perfumes
+                                            Masculinos</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Perfumes
+                                            Femininos</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Hidratantes</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Desodorantes</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Entregas</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Para sua
+                                            Categorias</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Promoções</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <h4 class="mb-3">Institucional</h4>
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Quem somos</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Sobre
+                                            perfumes</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Dicas do
+                                            perfumista</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Política de
+                                            privacidade</a></li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Entregas</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Pagamentos</a>
+                                    </li>
+                                    <li class="mb-3"><a href="#" class="text-decoration-none text-dark">Trocas e
+                                            devoluções</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+
+        <div class="row bg-black text-white p-4">
+            <div class="col fs-6">
+                <span class="fw-semibold">Copyright Lorem Ipsum Cosméticos- 2032. Todos os direitos reservados.</span>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
